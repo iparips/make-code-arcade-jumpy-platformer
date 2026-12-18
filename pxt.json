@@ -34,7 +34,7 @@
         "src/introduction/dialog-images.ts",
         "src/introduction/introduction.ts",
         "src/contact-resolver.ts",
-        "src/main.ts"
+        "src/jumpy-platformer.ts"
     ],
     "testFiles": [
         "test.ts"

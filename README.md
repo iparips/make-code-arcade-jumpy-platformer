@@ -20,6 +20,10 @@ To edit this repository in MakeCode.
 * click on **Import** then click on **Import URL**
 * paste **https://github.com/iparips/jumpy-platformer** and click import
 
+## Credits
+
+Jumpy Platformer started as Microsoft's [Jumpy Platformer](https://github.com/microsoft/pxt-arcade/blob/v4.2.2/docs/blocks-games/jumpy-platformer.md) gallery game from microsoft/pxt-arcade, under the MIT licence in [LICENSE](LICENSE).
+
 #### Metadata (used for search, rendering)
 
 * for PXT/arcade

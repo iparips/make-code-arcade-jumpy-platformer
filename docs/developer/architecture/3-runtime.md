@@ -1,19 +1,19 @@
 # Runtime
 
-src/main.ts runs top to bottom once. It builds the objects, registers callbacks with the Arcade runtime, loads level 0 and shows the introduction. After that, the runtime drives everything: button events, sprite overlaps, and four per-frame update loops.
+JumpyPlatformer.start (Game) runs top to bottom once, called from test.ts. It builds the objects, registers callbacks with the Arcade runtime, loads level 0 and shows the introduction. After that, the runtime drives everything: button events, sprite overlaps, and four per-frame update loops.
 
 ## Startup Order
 
 1. HeroFactory.buildHero (Game) creates the hero with gravity, horizontal controls at 100 pixels per second, camera follow, 3 lives and a score of 0.
 2. Sky.show (Game) sets the background, and HeroAnimations.attachTo (Game) gives the hero its eight animations.
-3. main.ts builds the controllers, spawners, loader and advancer, then registers the button and overlap handlers.
+3. JumpyPlatformer.start builds the controllers, spawners, loader and advancer, then registers the button and overlap handlers.
 4. LevelAdvancer.loadCurrentLevel (Game) loads level 0.
 5. Introduction.give (Game) shows three instruction dialogs. Each one awards a point.
-6. main.ts registers the four per-frame loops.
+6. JumpyPlatformer.start registers the four per-frame loops.
 
 ```mermaid
 sequenceDiagram
-    participant Main as main.ts [Game]
+    participant Main as JumpyPlatformer.start [Game]
     participant Advancer as LevelAdvancer [Game]
     participant Loader as LevelLoader [Game]
     participant Tilemaps as LevelTilemaps [Game]
