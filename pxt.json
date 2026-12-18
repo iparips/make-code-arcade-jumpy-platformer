@@ -3,15 +3,38 @@
     "description": "",
     "dependencies": {
         "device": "*",
-        "animation": "*"
+        "animation": "*",
+        "hw---samd51": "*"
     },
     "files": [
-        "main.blocks",
-        "main.ts",
         "README.md",
         "assets.json",
         "tilemap.g.jres",
-        "tilemap.g.ts"
+        "tilemap.g.ts",
+        "src/action-kind.ts",
+        "src/sprite-kinds.ts",
+        "src/game-settings.ts",
+        "src/sky.ts",
+        "src/hero/hero-images.ts",
+        "src/hero/hero-factory.ts",
+        "src/hero/hero-animations.ts",
+        "src/hero/hero-jump-controller.ts",
+        "src/hero/hero-animator.ts",
+        "src/enemies/enemy-images.ts",
+        "src/enemies/flier-animations.ts",
+        "src/enemies/enemy-spawner.ts",
+        "src/enemies/bumper-mover.ts",
+        "src/enemies/flier-mover.ts",
+        "src/level/coin-images.ts",
+        "src/level/coin-spawner.ts",
+        "src/level/level-tilemaps.ts",
+        "src/level/level-loader.ts",
+        "src/level/level-progress-repository.ts",
+        "src/level/level-advancer.ts",
+        "src/introduction/dialog-images.ts",
+        "src/introduction/introduction.ts",
+        "src/contact-resolver.ts",
+        "src/main.ts"
     ],
     "testFiles": [
         "test.ts"
@@ -23,5 +46,5 @@
     "supportedTargets": [
         "arcade"
     ],
-    "preferredEditor": "blocksprj"
+    "preferredEditor": "tsprj"
 }
