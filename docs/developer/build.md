@@ -84,7 +84,9 @@ Run `pxt clean` between builds for different chips, or files from the previous c
 
 1. Connect the device with a USB cable that carries data, not only power.
 2. Put it in bootloader mode, usually by double-pressing reset. It mounts as a USB drive, named like ARCADE-D5.
-3. Copy built/binary.uf2 onto that drive. The device reboots into the game.
+3. Run `make install`. It builds for the ARCADE Max, finds the mounted UF2 drive, and copies built/binary.uf2 onto it. The device reboots into the game.
+
+Without make, copy built/binary.uf2 onto the drive by hand.
 
 Load only .uf2 files built by MakeCode or the device's maker. Kitronik warns that other firmware can leave its devices unrecoverable.
 
@@ -96,6 +98,7 @@ If the screen or buttons misbehave, download from the web editor instead: open t
 |-----------------------|------------------------------------------------------------|
 | make build            | pxt build                                                  |
 | make build-arcade-max | pxt clean, then install and build with --hw samd51         |
+| make install          | make build-arcade-max, then copy the UF2 onto the device   |
 | make deploy           | pxt deploy                                                 |
 | make test             | pxt test                                                   |
 | make                  | pxt deploy                                                 |
