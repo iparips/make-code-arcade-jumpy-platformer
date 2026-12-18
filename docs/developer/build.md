@@ -28,7 +28,7 @@ The game runs in a browser three ways. All three load the MakeCode simulator fro
 |-------------------|------------------------------------------|-------------------------------------|
 | pxt serve         | The working tree, in a local editor      | Checking a change while editing     |
 | Local static page | assets/js/binary.js, the committed build | Checking the page before publishing |
-| GitHub Pages      | assets/js/binary.js on master            | Sharing a link to play              |
+| GitHub Pages      | assets/js/binary.js on main              | Sharing a link to play              |
 
 ### Local Editor
 
